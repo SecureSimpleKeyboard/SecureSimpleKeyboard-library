@@ -1,3 +1,11 @@
+# SecureSimpleKeyboard library
+
+-----------------
+
+# Use SecureSimpleKeyboard app as a library in your app!
+
+------------------
+
 # SecureSimpleKeyboard
 
 <img src="images/screenshot-0.png"
