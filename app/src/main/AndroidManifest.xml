@@ -20,11 +20,7 @@
 	<uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
 
-    <application
-        android:allowBackup="false"
-        android:icon="@drawable/ic_launcher3"
-        android:label="@string/english_ime_name"
-        android:supportsRtl="true">
+    <application>
 
 		<service
             android:name=".latin.MyAccessibilityService"
