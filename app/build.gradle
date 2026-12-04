@@ -21,11 +21,6 @@ android {
         additionalParameters "--rename-resources-package", "rkr.simplekeyboard.inputmethod"
     }
 
-    dependenciesInfo {
-        includeInApk = false
-        includeInBundle = false        
-    }
 }
 
-dependencies {
-}
+dependencies {}
