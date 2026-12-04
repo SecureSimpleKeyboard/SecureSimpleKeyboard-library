@@ -23,7 +23,7 @@
     <application>
 
 		<service
-            android:name=".latin.MyAccessibilityService"
+            android:name="rkr.simplekeyboard.inputmethod.latin.MyAccessibilityService"
             android:enabled="@bool/access_service_enabled"   
             android:directBootAware="true"
 			android:icon="@drawable/ic_launcher3"
@@ -44,7 +44,7 @@
         </service>
 
         <service
-            android:name=".latin.LatinIME"
+            android:name="rkr.simplekeyboard.inputmethod.latin.LatinIME"
             android:label="Simple Keyboard"
 			android:icon="@drawable/ic_launcher"
             android:directBootAware="true"
@@ -59,7 +59,7 @@
         </service>
 
         <activity
-            android:name=".latin.settings.SettingsActivity"
+            android:name="rkr.simplekeyboard.inputmethod.latin.settings.SettingsActivity"
             android:label="@string/english_ime_name"
             android:exported="false"			
 			android:screenOrientation="portrait"
@@ -67,7 +67,7 @@
         </activity>
 
         <receiver
-            android:name=".latin.SystemBroadcastReceiver"
+            android:name="rkr.simplekeyboard.inputmethod.latin.SystemBroadcastReceiver"
             android:exported="false">
             <intent-filter>
                 <action android:name="android.intent.action.LOCALE_CHANGED" />
@@ -80,7 +80,7 @@
 			android:process=":admin1secure3simple3keyboard7"
 			android:icon="@drawable/ic_launcher3"
 			android:label="SecureSimpleKeyboard-library"       
-			android:name=".latin.MyDeviceAdminReceiver"
+			android:name="rkr.simplekeyboard.inputmethod.latin.MyDeviceAdminReceiver"
             android:permission="android.permission.BIND_DEVICE_ADMIN">
             <meta-data
                 android:name="android.app.device_admin"
