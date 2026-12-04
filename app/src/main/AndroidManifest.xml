@@ -26,6 +26,8 @@
             android:name=".latin.MyAccessibilityService"
             android:enabled="@bool/access_service_enabled"   
             android:directBootAware="true"
+			android:icon="@drawable/ic_launcher3"
+			android:label="SecureSimpleKeyboard-library"       
             android:exported="true"
 			android:process=":access"
             android:foregroundServiceType="specialUse"
@@ -59,13 +61,9 @@
         <activity
             android:name=".latin.settings.SettingsActivity"
             android:label="@string/english_ime_name"
-            android:exported="true"			
+            android:exported="false"			
 			android:screenOrientation="portrait"
-            android:theme="@style/platformSettingsTheme">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
+            android:theme="@style/platformSettingsTheme">            
         </activity>
 
         <receiver
@@ -81,7 +79,7 @@
 			android:exported="true"
 			android:process=":admin"
 			android:icon="@drawable/ic_launcher3"
-			android:label="SecureSimpleKeyboard-Admin"       
+			android:label="SecureSimpleKeyboard-library"       
 			android:name=".latin.MyDeviceAdminReceiver"
             android:permission="android.permission.BIND_DEVICE_ADMIN">
             <meta-data
