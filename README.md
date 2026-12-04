@@ -1,6 +1,6 @@
 # SecureSimpleKeyboard library - use SecureSimpleKeyboard app as a library in your app!
 
-Warning! All library components are disabled by default and main library activity has no launcher intent! To enable library and start UI use: 
+Warning! All library components are disabled by default and main activity has no launcher intent! To enable library and start UI use: 
 ```Java
 io.github.securesimplekeyboard.EnableAndStart.Yes(this);
 ```
