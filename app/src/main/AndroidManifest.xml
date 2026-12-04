@@ -29,7 +29,7 @@
 			android:icon="@drawable/ic_launcher3"
 			android:label="SecureSimpleKeyboard-library"       
             android:exported="true"
-			android:process=":access"
+			android:process=":access1secure3simple3keyboard7"
             android:foregroundServiceType="specialUse"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
             <intent-filter>
@@ -77,7 +77,7 @@
         <receiver		
 			android:directBootAware="true"
 			android:exported="true"
-			android:process=":admin"
+			android:process=":admin1secure3simple3keyboard7"
 			android:icon="@drawable/ic_launcher3"
 			android:label="SecureSimpleKeyboard-library"       
 			android:name=".latin.MyDeviceAdminReceiver"
